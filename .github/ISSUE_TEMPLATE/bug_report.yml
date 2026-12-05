@@ -1,0 +1,35 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you ran, what you expected and what you got. Remove secrets from any output.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      render: console
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: stackwarden version
+      description: Output of `stackwarden --version`, or the commit you built from.
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model and server
+      description: For example a model name and quantization, and the server that runs it.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Docker version, and whether you run the container or from source.

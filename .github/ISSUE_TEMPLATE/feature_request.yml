@@ -1,0 +1,27 @@
+name: Feature request
+description: Propose a new capability or a change in behavior
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do that you cannot do today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: What should stackwarden do? If this is a tool, give its name, parameters and risk tier.
+    validations:
+      required: true
+  - type: textarea
+    id: small-models
+    attributes:
+      label: Small model fit
+      description: How does this stay usable with a small local model? See docs/small-models.md.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

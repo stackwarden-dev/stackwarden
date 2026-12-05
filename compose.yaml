@@ -1,0 +1,13 @@
+services:
+  stackwarden:
+    build: .
+    image: stackwarden:local
+    env_file: .env
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    group_add:
+      - "${DOCKER_GID:?set DOCKER_GID in .env, see docs/container.md}"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+    stdin_open: true
+    tty: true
