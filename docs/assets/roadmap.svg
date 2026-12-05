@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="418" viewBox="0 0 880 418" role="img" aria-label="Roadmap: phase 0 foundation is done, phase 1 container operations is next, phases 2 to 8 are planned">
+<title>Roadmap: phase 0 foundation is done, phase 1 container operations is next, phases 2 to 8 are planned</title>
+<rect x="0.5" y="0.5" width="879" height="417" rx="14" fill="#0e141c" stroke="#2b3545"/>
+<rect x="24" y="24" width="266" height="112" rx="10" fill="#161d29" stroke="#56d364" />
+<text x="40" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 0</text>
+<rect x="232" y="38" width="44" height="20" rx="10" fill="#56d364"/>
+<text x="254.0" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="700" fill="#0e141c" text-anchor="middle">done</text>
+<text x="40" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Foundation</text>
+<text x="40" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">agent loop, approval gate,</text>
+<text x="40" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">4 container tools, image, CI</text>
+<rect x="307" y="24" width="266" height="112" rx="10" fill="#161d29" stroke="#e3b341" />
+<text x="323" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 1</text>
+<rect x="515" y="38" width="44" height="20" rx="10" fill="none" stroke="#e3b341"/>
+<text x="537.0" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#e3b341" text-anchor="middle">next</text>
+<text x="323" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Container ops</text>
+<text x="323" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">compose stacks, image updates,</text>
+<text x="323" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">allowlisted exec</text>
+<rect x="590" y="24" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="606" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 2</text>
+<rect x="778" y="38" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="810.0" y="52" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="606" y="80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Recipes</text>
+<text x="606" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">multi-step jobs in one call,</text>
+<text x="606" y="121" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">Jellyfin plugins first</text>
+<rect x="24" y="153" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="40" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 3</text>
+<rect x="212" y="167" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="244.0" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="40" y="209" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Backups</text>
+<text x="40" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">snapshot before changes,</text>
+<text x="40" y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">restore, verify, schedules</text>
+<rect x="307" y="153" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="323" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 4</text>
+<rect x="495" y="167" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="527.0" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="323" y="209" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Memory</text>
+<text x="323" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">two tiers with local</text>
+<text x="323" y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">embeddings</text>
+<rect x="590" y="153" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="606" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 5</text>
+<rect x="778" y="167" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="810.0" y="181" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="606" y="209" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Hosts</text>
+<text x="606" y="233" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">Linux hosts over SSH,</text>
+<text x="606" y="250" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">remote and cloud targets</text>
+<rect x="24" y="282" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="40" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 6</text>
+<rect x="212" y="296" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="244.0" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="40" y="338" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Service and web UI</text>
+<text x="40" y="362" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">friendly local web UI,</text>
+<text x="40" y="379" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">database, API, audit log</text>
+<rect x="307" y="282" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="323" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 7</text>
+<rect x="495" y="296" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="527.0" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="323" y="338" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Alerts and automations</text>
+<text x="323" y="362" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">alerts that ask what to do,</text>
+<text x="323" y="379" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">when-this-do-that rules, cron</text>
+<rect x="590" y="282" width="266" height="112" rx="10" fill="#161d29" stroke="#2b3545" />
+<text x="606" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="start">PHASE 8</text>
+<rect x="778" y="296" width="64" height="20" rx="10" fill="none" stroke="#8b98a9"/>
+<text x="810.0" y="310" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11" font-weight="400" fill="#8b98a9" text-anchor="middle">planned</text>
+<text x="606" y="338" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="15" font-weight="700" fill="#e6edf3" text-anchor="start">Agent workspace</text>
+<text x="606" y="362" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">tools and memory for</text>
+<text x="606" y="379" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="11.5" font-weight="400" fill="#8b98a9" text-anchor="start">coding agents</text>
+</svg>

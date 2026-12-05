@@ -35,6 +35,7 @@ hardware.
 | `tests/unit/` | fast tests; fakes live in `tests/fakes.py` |
 | `tests/integration/` | tests marked `integration` |
 | `docs/` | topic documents, listed below |
+| `docs/assets/` | README graphics as hand-edited SVG; update `roadmap.svg` when a phase changes state |
 
 ## Rules
 

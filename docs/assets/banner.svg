@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="200" viewBox="0 0 880 200" role="img" aria-label="stackwarden: run your containers and homelab by asking">
+<title>stackwarden: run your containers and homelab by asking</title>
+<rect x="0.5" y="0.5" width="879" height="199" rx="14" fill="#0e141c" stroke="#2b3545"/>
+<g transform="translate(44 36)">
+<path d="M56 6 L100 22 V60 C100 88 82 108 56 118 C30 108 12 88 12 60 V22 Z" fill="#161d29" stroke="#3fd0b6" stroke-width="3" stroke-linejoin="round"/>
+<rect x="30" y="36" width="52" height="14" rx="3" fill="#56d364"/>
+<rect x="30" y="57" width="52" height="14" rx="3" fill="#e3b341"/>
+<rect x="36" y="78" width="40" height="14" rx="3" fill="#f47067"/>
+</g>
+<text x="176" y="88" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="46" font-weight="700" fill="#e6edf3">stack<tspan fill="#3fd0b6">warden</tspan></text>
+<text x="178" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#c3ced9" text-anchor="start">Run your containers and homelab by asking. Local models first.</text>
+<rect x="178" y="144" width="106" height="26" rx="13" fill="#161d29" stroke="#2b3545"/>
+<circle cx="192" cy="157" r="4" fill="#56d364"/>
+<text x="203" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">read: runs</text>
+<rect x="296" y="144" width="156" height="26" rx="13" fill="#161d29" stroke="#2b3545"/>
+<circle cx="310" cy="157" r="4" fill="#e3b341"/>
+<text x="321" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">write: asks first</text>
+<rect x="464" y="144" width="207" height="26" rx="13" fill="#161d29" stroke="#2b3545"/>
+<circle cx="478" cy="157" r="4" fill="#f47067"/>
+<text x="489" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" font-weight="400" fill="#e6edf3" text-anchor="start">destructive: always asks</text>
+</svg>

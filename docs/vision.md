@@ -9,6 +9,8 @@ local or hosted, and ask for things in plain language:
 - "why does the download stack keep restarting?"
 - "back up the photo library volumes before I upgrade"
 - "which machines are low on disk?"
+- "email me if anything stays unhealthy for five minutes, and ask me what to do"
+- "every night at three, back up the photo volumes"
 
 It carries out the work through audited tools, asks before it changes
 anything, and remembers what it learned about your setup.
@@ -100,14 +102,46 @@ candidate), and the tier 1 budget.
 Open decision: how the container reaches its own host (SSH to the host is the
 default candidate, since it keeps the image unprivileged).
 
-### Phase 6: service mode
+### Phase 6: service and web interface
 
-- Long-running process with an HTTP API in addition to the CLI.
-- Scheduled checks and notifications.
-- A queue for approvals so writes can be confirmed from another device.
-- Audit log of every tool call, its arguments, approval and result.
+stackwarden becomes a long-running service as well as a command.
 
-### Phase 7: workspace for coding agents
+- A friendly web interface on localhost: talk to it, see every container and
+  host at a glance, approve or deny pending actions, and read what it did and
+  why. It must be usable by someone who never opens a terminal.
+- A database for everything that has to outlive one request: conversations,
+  pending approvals, automations, alert history and the audit log.
+- An HTTP API that the web interface, the command line and other tools share.
+- An audit log of every tool call with its arguments, approval and result.
+
+Open decisions: the database (SQLite is the default candidate, since it needs
+no extra container), how the web interface is built without breaking the
+dependency policy, and authentication, which is required even on localhost
+because the interface can change the host.
+
+### Phase 7: alerts and automations
+
+- **Alerts that ask a question.** When something goes wrong, stackwarden does
+  not only report it. It explains what it found and offers choices, for
+  example: "jellyfin has restarted five times in ten minutes after last
+  night's update. Roll back, restart once more, or leave it?" You answer from
+  the email or the web interface and it carries out your choice.
+- **Channels.** Email first. Others, such as push and chat webhooks, by
+  demand.
+- **Automations in plain language.** "When a container is unhealthy for five
+  minutes, restart it and tell me." "Every night at three, back up the photo
+  volumes." Each request is turned into an explicit rule with a trigger, a
+  condition and an action that you can read, edit, pause and delete in the
+  web interface.
+- **Schedules.** Cron-style triggers for automations and health checks.
+- **Same safety rules.** An automation runs under the risk limit you gave it
+  when you created it. Destructive actions never run unattended; they become
+  an alert with a question.
+
+Open decisions: how email is sent (SMTP settings supplied by the operator is
+the default candidate) and how a reply or link in an alert is authenticated.
+
+### Phase 8: workspace for coding agents
 
 - Expose tools and memory to external coding agents over a standard tool
   protocol, so an agent gets environment knowledge without spending context
@@ -119,6 +153,5 @@ Open decision: which protocol to expose first.
 
 ## Not planned
 
-- A web dashboard. Other projects do that well.
 - Running without an approval policy.
 - Anything that requires a specific model vendor.
